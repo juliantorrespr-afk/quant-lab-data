@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 12:41 UTC",
+ "generated": "2026-11-28 20:43 UTC",
  "quotes": {
   "QQQ": {
    "price": 650.99,
@@ -29,8 +29,8 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 59188.4,
-   "chg": -1.13,
+   "price": 59208.7,
+   "chg": -1.09,
    "src": "kraken"
   },
   "XAUUSD": {
@@ -549,8 +549,8 @@
     "dist_pct": "-15.85",
     "confidence": "HIGH",
     "close": "327.45",
-    "next_close": 334.4,
-    "next_ret_pct": 2.122,
+    "next_close": "334.4",
+    "next_ret_pct": "2.122",
     "result": "RIGHT",
     "scored_on": "2026-11-27",
     "source": "LIVE"
@@ -562,8 +562,8 @@
     "dist_pct": "-10.63",
     "confidence": "HIGH",
     "close": "633.93",
-    "next_close": 650.99,
-    "next_ret_pct": 2.691,
+    "next_close": "650.99",
+    "next_ret_pct": "2.691",
     "result": "WRONG",
     "scored_on": "2026-11-27",
     "source": "LIVE"
@@ -572,9 +572,9 @@
     "as_of": "2026-11-27",
     "sleeve": "BTC",
     "call": "FLAT",
-    "dist_pct": -17.9,
+    "dist_pct": "-17.9",
     "confidence": "HIGH",
-    "close": 59863.7,
+    "close": "59863.7",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -585,9 +585,9 @@
     "as_of": "2026-11-27",
     "sleeve": "GLD",
     "call": "HELD",
-    "dist_pct": -13.91,
+    "dist_pct": "-13.91",
     "confidence": "HIGH",
-    "close": 334.4,
+    "close": "334.4",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -598,9 +598,9 @@
     "as_of": "2026-11-27",
     "sleeve": "QQQ",
     "call": "FLAT",
-    "dist_pct": -8.21,
+    "dist_pct": "-8.21",
     "confidence": "HIGH",
-    "close": 650.99,
+    "close": "650.99",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -616,7 +616,7 @@
   "since_start_pct": -3.479,
   "today_pct": -0.0,
   "from_hwm_pct": -5.763,
-  "marked_at": "12:41 UTC"
+  "marked_at": "20:43 UTC"
  },
  "health": {
   "signal_age_days": 1,
