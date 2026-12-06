@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 19:03 UTC",
+ "generated": "2026-12-06 01:27 UTC",
  "quotes": {
   "QQQ": {
    "price": 654.41,
@@ -29,8 +29,8 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 43329.3,
-   "chg": -4.63,
+   "price": 43473.3,
+   "chg": 1.04,
    "src": "kraken"
   },
   "XAUUSD": {
@@ -616,10 +616,10 @@
   "since_start_pct": -3.116,
   "today_pct": -0.0,
   "from_hwm_pct": -5.408,
-  "marked_at": "19:03 UTC"
+  "marked_at": "01:27 UTC"
  },
  "health": {
-  "signal_age_days": 1,
+  "signal_age_days": 2,
   "signals_ok": true,
   "bot_run": "2026-12-05T07:28+00:00",
   "halted": false,
