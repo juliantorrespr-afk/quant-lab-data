@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 18:30 UTC",
+ "generated": "2026-12-07 09:28 UTC",
  "quotes": {
   "QQQ": {
    "price": 654.41,
@@ -29,24 +29,24 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 45987.2,
-   "chg": 6.88,
+   "price": 48384.5,
+   "chg": 4.31,
    "src": "kraken"
   },
   "XAUUSD": {
-   "price": 3783.3,
-   "chg": 4.29,
+   "price": 3818.2,
+   "chg": 3.77,
    "src": "yahoo"
   },
   "NQ1!": {
-   "price": 26937.75,
-   "chg": -2.27,
+   "price": 26884.5,
+   "chg": -1.94,
    "src": "yahoo"
   }
  },
  "signals": {
   "as_of": "2026-12-04",
-  "run": "2026-12-06T07:14+00:00",
+  "run": "2026-12-07T07:49+00:00",
   "QQQ": {
    "close": 654.41,
    "sma150": 709.24,
@@ -128,7 +128,7 @@
    "GLD": 322.87
   },
   "eval": {
-   "day": "2026-12-06",
+   "day": "2026-12-07",
    "day_start": 96884.30987375126,
    "attempt": 1,
    "days_traded": 14,
@@ -616,12 +616,12 @@
   "since_start_pct": -3.116,
   "today_pct": -0.0,
   "from_hwm_pct": -5.408,
-  "marked_at": "18:30 UTC"
+  "marked_at": "09:28 UTC"
  },
  "health": {
-  "signal_age_days": 2,
+  "signal_age_days": 3,
   "signals_ok": true,
-  "bot_run": "2026-12-06T07:14+00:00",
+  "bot_run": "2026-12-07T07:49+00:00",
   "halted": false,
   "broker_match": false
  }
