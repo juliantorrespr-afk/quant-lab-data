@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 21:43 UTC",
+ "generated": "2026-12-09 06:24 UTC",
  "quotes": {
   "QQQ": {
    "price": 649.73,
@@ -29,18 +29,18 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 47502.4,
-   "chg": 0.22,
+   "price": 47561.8,
+   "chg": 0.57,
    "src": "kraken"
   },
   "XAUUSD": {
-   "price": 3781.6,
-   "chg": 0.28,
+   "price": 3781.1,
+   "chg": -0.06,
    "src": "yahoo"
   },
   "NQ1!": {
-   "price": 26687.75,
-   "chg": -3.5,
+   "price": 26442.25,
+   "chg": -1.84,
    "src": "yahoo"
   }
  },
@@ -549,8 +549,8 @@
     "dist_pct": "-10.03",
     "confidence": "HIGH",
     "close": "346.91",
-    "next_close": 346.38,
-    "next_ret_pct": -0.153,
+    "next_close": "346.38",
+    "next_ret_pct": "-0.153",
     "result": "WRONG",
     "scored_on": "2026-12-07",
     "source": "LIVE"
@@ -562,8 +562,8 @@
     "dist_pct": "-7.73",
     "confidence": "HIGH",
     "close": "654.41",
-    "next_close": 644.16,
-    "next_ret_pct": -1.566,
+    "next_close": "644.16",
+    "next_ret_pct": "-1.566",
     "result": "RIGHT",
     "scored_on": "2026-12-07",
     "source": "LIVE"
@@ -572,9 +572,9 @@
     "as_of": "2026-12-07",
     "sleeve": "BTC",
     "call": "FLAT",
-    "dist_pct": -34.42,
+    "dist_pct": "-34.42",
     "confidence": "HIGH",
-    "close": 47400.0,
+    "close": "47400.0",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -585,9 +585,9 @@
     "as_of": "2026-12-07",
     "sleeve": "GLD",
     "call": "HELD",
-    "dist_pct": -10.06,
+    "dist_pct": "-10.06",
     "confidence": "HIGH",
-    "close": 346.38,
+    "close": "346.38",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -598,9 +598,9 @@
     "as_of": "2026-12-07",
     "sleeve": "QQQ",
     "call": "FLAT",
-    "dist_pct": -9.15,
+    "dist_pct": "-9.15",
     "confidence": "HIGH",
-    "close": 644.16,
+    "close": "644.16",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -616,10 +616,10 @@
   "since_start_pct": -3.182,
   "today_pct": -0.053,
   "from_hwm_pct": -5.474,
-  "marked_at": "21:43 UTC"
+  "marked_at": "06:24 UTC"
  },
  "health": {
-  "signal_age_days": 1,
+  "signal_age_days": 2,
   "signals_ok": true,
   "bot_run": "2026-12-08T10:47+00:00",
   "halted": false,
