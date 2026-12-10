@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 22:00 UTC",
+ "generated": "2026-12-10 11:01 UTC",
  "quotes": {
   "QQQ": {
    "price": 653.69,
@@ -29,18 +29,18 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 49975.6,
-   "chg": 5.67,
+   "price": 47881.3,
+   "chg": -5.05,
    "src": "kraken"
   },
   "XAUUSD": {
-   "price": 3861.8,
-   "chg": 2.07,
+   "price": 3797.7,
+   "chg": 0.34,
    "src": "yahoo"
   },
   "NQ1!": {
-   "price": 26904.0,
-   "chg": -0.13,
+   "price": 26617.5,
+   "chg": 0.48,
    "src": "yahoo"
   }
  },
@@ -536,8 +536,8 @@
     "dist_pct": "-34.42",
     "confidence": "HIGH",
     "close": "47400.0",
-    "next_close": 47285.0,
-    "next_ret_pct": -0.243,
+    "next_close": "47285.0",
+    "next_ret_pct": "-0.243",
     "result": "RIGHT",
     "scored_on": "2026-12-08",
     "source": "LIVE"
@@ -549,8 +549,8 @@
     "dist_pct": "-10.06",
     "confidence": "HIGH",
     "close": "346.38",
-    "next_close": 344.61,
-    "next_ret_pct": -0.511,
+    "next_close": "344.61",
+    "next_ret_pct": "-0.511",
     "result": "WRONG",
     "scored_on": "2026-12-08",
     "source": "LIVE"
@@ -562,8 +562,8 @@
     "dist_pct": "-9.15",
     "confidence": "HIGH",
     "close": "644.16",
-    "next_close": 649.73,
-    "next_ret_pct": 0.865,
+    "next_close": "649.73",
+    "next_ret_pct": "0.865",
     "result": "WRONG",
     "scored_on": "2026-12-08",
     "source": "LIVE"
@@ -572,9 +572,9 @@
     "as_of": "2026-12-08",
     "sleeve": "BTC",
     "call": "FLAT",
-    "dist_pct": -34.48,
+    "dist_pct": "-34.48",
     "confidence": "HIGH",
-    "close": 47285.0,
+    "close": "47285.0",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -585,9 +585,9 @@
     "as_of": "2026-12-08",
     "sleeve": "GLD",
     "call": "HELD",
-    "dist_pct": -10.41,
+    "dist_pct": "-10.41",
     "confidence": "HIGH",
-    "close": 344.61,
+    "close": "344.61",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -598,9 +598,9 @@
     "as_of": "2026-12-08",
     "sleeve": "QQQ",
     "call": "FLAT",
-    "dist_pct": -8.34,
+    "dist_pct": "-8.34",
     "confidence": "HIGH",
-    "close": 649.73,
+    "close": "649.73",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -616,10 +616,10 @@
   "since_start_pct": -2.947,
   "today_pct": 0.243,
   "from_hwm_pct": -5.244,
-  "marked_at": "22:00 UTC"
+  "marked_at": "11:01 UTC"
  },
  "health": {
-  "signal_age_days": 1,
+  "signal_age_days": 2,
   "signals_ok": true,
   "bot_run": "2026-12-09T11:02+00:00",
   "halted": false,
