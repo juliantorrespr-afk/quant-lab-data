@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 05:00 UTC",
+ "generated": "2026-12-13 20:52 UTC",
  "quotes": {
   "QQQ": {
    "price": 640.57,
@@ -29,8 +29,8 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 48108.3,
-   "chg": 1.06,
+   "price": 47928.4,
+   "chg": 0.68,
    "src": "kraken"
   },
   "XAUUSD": {
@@ -46,7 +46,7 @@
  },
  "signals": {
   "as_of": "2026-12-11",
-  "run": "2026-12-12T14:39+00:00",
+  "run": "2026-12-13T13:10+00:00",
   "QQQ": {
    "close": 640.57,
    "sma150": 707.7,
@@ -128,7 +128,7 @@
    "GLD": 322.87
   },
   "eval": {
-   "day": "2026-12-12",
+   "day": "2026-12-13",
    "day_start": 96706.64209658322,
    "attempt": 1,
    "days_traded": 14,
@@ -434,22 +434,22 @@
   }
  ],
  "scorecard": {
-  "n_scored": 8550,
+  "n_scored": 8551,
   "hit_rate": 53.6,
-  "n_live": 189,
-  "live_hit_rate": 50.3,
+  "n_live": 190,
+  "live_hit_rate": 50.0,
   "by_sleeve": {
    "QQQ": 55.5,
-   "BTC": 52.0,
+   "BTC": 51.9,
    "GLD": 53.4
   },
   "by_conf": {
-   "HIGH": 54.1,
+   "HIGH": 54.0,
    "MEDIUM": 51.2,
    "LOW": 54.3
   },
-  "last30": 50.0,
-  "open_calls": 3,
+  "last30": 48.9,
+  "open_calls": 2,
   "live_rows": [
    {
     "as_of": "2026-12-08",
@@ -536,8 +536,8 @@
     "dist_pct": "-34.89",
     "confidence": "HIGH",
     "close": "46866.6",
-    "next_close": 46932.7,
-    "next_ret_pct": 0.141,
+    "next_close": "46932.7",
+    "next_ret_pct": "0.141",
     "result": "WRONG",
     "scored_on": "2026-12-11",
     "source": "LIVE"
@@ -549,8 +549,8 @@
     "dist_pct": "-11.83",
     "confidence": "HIGH",
     "close": "338.14",
-    "next_close": 340.79,
-    "next_ret_pct": 0.784,
+    "next_close": "340.79",
+    "next_ret_pct": "0.784",
     "result": "RIGHT",
     "scored_on": "2026-12-11",
     "source": "LIVE"
@@ -562,8 +562,8 @@
     "dist_pct": "-10.67",
     "confidence": "HIGH",
     "close": "632.6",
-    "next_close": 640.57,
-    "next_ret_pct": 1.26,
+    "next_close": "640.57",
+    "next_ret_pct": "1.26",
     "result": "WRONG",
     "scored_on": "2026-12-11",
     "source": "LIVE"
@@ -572,22 +572,22 @@
     "as_of": "2026-12-11",
     "sleeve": "BTC",
     "call": "FLAT",
-    "dist_pct": -34.69,
+    "dist_pct": "-34.69",
     "confidence": "HIGH",
-    "close": 46932.7,
-    "next_close": "",
-    "next_ret_pct": "",
-    "result": "",
-    "scored_on": "",
+    "close": "46932.7",
+    "next_close": 47602.1,
+    "next_ret_pct": 1.426,
+    "result": "WRONG",
+    "scored_on": "2026-12-12",
     "source": "LIVE"
    },
    {
     "as_of": "2026-12-11",
     "sleeve": "GLD",
     "call": "HELD",
-    "dist_pct": -10.99,
+    "dist_pct": "-10.99",
     "confidence": "HIGH",
-    "close": 340.79,
+    "close": "340.79",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -598,9 +598,9 @@
     "as_of": "2026-12-11",
     "sleeve": "QQQ",
     "call": "FLAT",
-    "dist_pct": -9.49,
+    "dist_pct": "-9.49",
     "confidence": "HIGH",
-    "close": 640.57,
+    "close": "640.57",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -616,12 +616,12 @@
   "since_start_pct": -3.293,
   "today_pct": 0.0,
   "from_hwm_pct": -5.582,
-  "marked_at": "05:00 UTC"
+  "marked_at": "20:52 UTC"
  },
  "health": {
   "signal_age_days": 2,
   "signals_ok": true,
-  "bot_run": "2026-12-12T14:39+00:00",
+  "bot_run": "2026-12-13T13:10+00:00",
   "halted": false,
   "broker_match": false
  }
