@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-16 15:02 UTC",
+ "generated": "2026-12-16 22:52 UTC",
  "quotes": {
   "QQQ": {
-   "price": 633.565,
-   "chg": 1.1228512601152512,
-   "sma200": 686.486075,
-   "rsi": 42.11715902357591,
-   "high": 636.32,
-   "low": 632.84,
+   "price": 638.94,
+   "chg": 1.9807511212551805,
+   "sma200": 686.5129499999999,
+   "rsi": 44.11457531519563,
+   "high": 641.92,
+   "low": 627.83,
    "src": "tradingview"
   },
   "SPY": {
-   "price": 690.9,
-   "chg": 0.33838244477684576,
-   "sma200": 735.45785,
-   "rsi": 32.86704899229899,
-   "high": 692.39,
-   "low": 690.67,
+   "price": 696.15,
+   "chg": 1.1008321594028097,
+   "sma200": 735.4841,
+   "rsi": 36.11604312725576,
+   "high": 698.62,
+   "low": 687.76,
    "src": "tradingview"
   },
   "GLD": {
-   "price": 333.88,
-   "chg": -1.5480789077934716,
-   "sma200": 394.77565000000004,
-   "rsi": 41.87841117955553,
-   "high": 334.3,
-   "low": 332.96,
+   "price": 335.09,
+   "chg": -1.1912835785686966,
+   "sma200": 394.7817,
+   "rsi": 42.56589857259286,
+   "high": 335.24,
+   "low": 330.94,
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 43250.6,
-   "chg": -2.23,
+   "price": 43807.7,
+   "chg": -0.97,
    "src": "kraken"
   },
   "XAUUSD": {
-   "price": 3665.5,
-   "chg": -2.09,
+   "price": 3676.5,
+   "chg": -1.8,
    "src": "yahoo"
   },
   "NQ1!": {
-   "price": 26191.5,
-   "chg": -0.5,
+   "price": 26564.0,
+   "chg": 0.92,
    "src": "yahoo"
   }
  },
@@ -575,8 +575,8 @@
     "dist_pct": "-36.1",
     "confidence": "HIGH",
     "close": "45700.0",
-    "next_close": 44238.6,
-    "next_ret_pct": -3.198,
+    "next_close": "44238.6",
+    "next_ret_pct": "-3.198",
     "result": "RIGHT",
     "scored_on": "2026-12-15",
     "source": "LIVE"
@@ -609,14 +609,14 @@
    }
   ]
  },
- "live_equity": 96506.04,
+ "live_equity": 96541.17,
  "start_equity": 100000.0,
  "pnl": {
-  "since_start_usd": -3493.96,
-  "since_start_pct": -3.494,
-  "today_pct": -0.045,
-  "from_hwm_pct": -5.778,
-  "marked_at": "15:02 UTC"
+  "since_start_usd": -3458.83,
+  "since_start_pct": -3.459,
+  "today_pct": -0.008,
+  "from_hwm_pct": -5.743,
+  "marked_at": "22:52 UTC"
  },
  "health": {
   "signal_age_days": 2,
