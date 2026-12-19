@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 13:49 UTC",
+ "generated": "2026-12-19 18:04 UTC",
  "quotes": {
   "QQQ": {
    "price": 677.9,
@@ -29,8 +29,8 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 47237.9,
-   "chg": 3.36,
+   "price": 46730.9,
+   "chg": 2.26,
    "src": "kraken"
   },
   "XAUUSD": {
@@ -536,8 +536,8 @@
     "dist_pct": "-37.03",
     "confidence": "HIGH",
     "close": "44774.6",
-    "next_close": 45700.1,
-    "next_ret_pct": 2.067,
+    "next_close": "45700.1",
+    "next_ret_pct": "2.067",
     "result": "WRONG",
     "scored_on": "2026-12-18",
     "source": "LIVE"
@@ -549,8 +549,8 @@
     "dist_pct": "-10.83",
     "confidence": "HIGH",
     "close": "339.19",
-    "next_close": 333.99,
-    "next_ret_pct": -1.533,
+    "next_close": "333.99",
+    "next_ret_pct": "-1.533",
     "result": "WRONG",
     "scored_on": "2026-12-18",
     "source": "LIVE"
@@ -562,8 +562,8 @@
     "dist_pct": "-5.44",
     "confidence": "HIGH",
     "close": "667.39",
-    "next_close": 677.9,
-    "next_ret_pct": 1.575,
+    "next_close": "677.9",
+    "next_ret_pct": "1.575",
     "result": "WRONG",
     "scored_on": "2026-12-18",
     "source": "LIVE"
@@ -572,9 +572,9 @@
     "as_of": "2026-12-18",
     "sleeve": "BTC",
     "call": "FLAT",
-    "dist_pct": -35.6,
+    "dist_pct": "-35.6",
     "confidence": "HIGH",
-    "close": 45700.1,
+    "close": "45700.1",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -585,9 +585,9 @@
     "as_of": "2026-12-18",
     "sleeve": "GLD",
     "call": "HELD",
-    "dist_pct": -12.07,
+    "dist_pct": "-12.07",
     "confidence": "HIGH",
-    "close": 333.99,
+    "close": "333.99",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -598,9 +598,9 @@
     "as_of": "2026-12-18",
     "sleeve": "QQQ",
     "call": "FLAT",
-    "dist_pct": -3.92,
+    "dist_pct": "-3.92",
     "confidence": "MEDIUM",
-    "close": 677.9,
+    "close": "677.9",
     "next_close": "",
     "next_ret_pct": "",
     "result": "",
@@ -616,7 +616,7 @@
   "since_start_pct": -3.491,
   "today_pct": 0.0,
   "from_hwm_pct": -5.775,
-  "marked_at": "13:49 UTC"
+  "marked_at": "18:04 UTC"
  },
  "health": {
   "signal_age_days": 1,
