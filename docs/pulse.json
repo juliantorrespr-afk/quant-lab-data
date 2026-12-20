@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 00:27 UTC",
+ "generated": "2026-12-20 05:53 UTC",
  "quotes": {
   "QQQ": {
    "price": 677.9,
@@ -29,24 +29,24 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 46862.8,
-   "chg": -0.38,
+   "price": 46375.5,
+   "chg": -1.41,
    "src": "kraken"
   },
   "XAUUSD": {
    "price": 3677.9,
-   "chg": -0.32,
+   "chg": -1.61,
    "src": "yahoo"
   },
   "NQ1!": {
    "price": 28118.25,
-   "chg": 8.2,
+   "chg": 9.2,
    "src": "yahoo"
   }
  },
  "signals": {
   "as_of": "2026-12-18",
-  "run": "2026-12-19T04:55+00:00",
+  "run": "2026-12-20T04:44+00:00",
   "QQQ": {
    "close": 677.9,
    "sma150": 705.58,
@@ -128,7 +128,7 @@
    "GLD": 322.87
   },
   "eval": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "day_start": 96509.2334552854,
    "attempt": 1,
    "days_traded": 14,
@@ -434,10 +434,10 @@
   }
  ],
  "scorecard": {
-  "n_scored": 8562,
+  "n_scored": 8563,
   "hit_rate": 53.6,
-  "n_live": 201,
-  "live_hit_rate": 49.8,
+  "n_live": 202,
+  "live_hit_rate": 49.5,
   "by_sleeve": {
    "QQQ": 55.5,
    "BTC": 51.9,
@@ -448,8 +448,8 @@
    "MEDIUM": 51.2,
    "LOW": 54.3
   },
-  "last30": 48.9,
-  "open_calls": 3,
+  "last30": 47.8,
+  "open_calls": 2,
   "live_rows": [
    {
     "as_of": "2026-12-14",
@@ -575,10 +575,10 @@
     "dist_pct": "-35.6",
     "confidence": "HIGH",
     "close": "45700.1",
-    "next_close": "",
-    "next_ret_pct": "",
-    "result": "",
-    "scored_on": "",
+    "next_close": 47040.6,
+    "next_ret_pct": 2.933,
+    "result": "WRONG",
+    "scored_on": "2026-12-19",
     "source": "LIVE"
    },
    {
@@ -616,12 +616,12 @@
   "since_start_pct": -3.491,
   "today_pct": 0.0,
   "from_hwm_pct": -5.775,
-  "marked_at": "00:27 UTC"
+  "marked_at": "05:53 UTC"
  },
  "health": {
   "signal_age_days": 2,
   "signals_ok": true,
-  "bot_run": "2026-12-19T04:55+00:00",
+  "bot_run": "2026-12-20T04:44+00:00",
   "halted": false,
   "broker_match": false
  }
