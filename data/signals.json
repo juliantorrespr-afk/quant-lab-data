@@ -1,41 +1,41 @@
 {
- "as_of": "2026-12-18",
- "run": "2026-12-21T05:17+00:00",
+ "as_of": "2026-12-21",
+ "run": "2026-12-22T06:32+00:00",
  "QQQ": {
-  "close": 677.9,
-  "sma150": 705.58,
-  "dist_pct": -3.92,
+  "close": 677.99,
+  "sma150": 705.4,
+  "dist_pct": -3.89,
   "state": "FLAT",
-  "vol20_pct": 43.2,
-  "size": 0.347,
+  "vol20_pct": 37.4,
+  "size": 0.401,
   "weight": 0.4,
-  "size_in_use": 0.3662448980923346
+  "size_in_use": 0.4011099611021136
  },
  "BTC": {
-  "close": 45700.1,
-  "sma150": 70965.37,
-  "dist_pct": -35.6,
+  "close": 44995.7,
+  "sma150": 70586.69,
+  "dist_pct": -36.25,
   "state": "FLAT",
-  "vol20_pct": 79.4,
-  "size": 0.504,
+  "vol20_pct": 80.4,
+  "size": 0.497,
   "weight": 0.2,
-  "size_in_use": 0.5125993742587486
+  "size_in_use": 0.4973700208834322
  },
  "GLD": {
-  "close": 333.99,
-  "sma150": 379.82,
-  "dist_pct": -12.07,
+  "close": 331.29,
+  "sma150": 379.24,
+  "dist_pct": -12.64,
   "state": "HELD",
-  "vol20_pct": 30.8,
-  "size": 0.488,
+  "vol20_pct": 27.9,
+  "size": 0.538,
   "weight": 0.4,
-  "size_in_use": 0.4697133166751132
+  "size_in_use": 0.5375675689049634
  },
  "book": {
-  "equity": 96509.23,
-  "marked_at_close": 96509.23,
+  "equity": 96430.85,
+  "marked_at_close": 96430.85,
   "hwm": 102423.75,
-  "dd_pct": -5.77,
+  "dd_pct": -5.85,
   "mode": "DRY"
  },
  "eval": {
@@ -43,10 +43,10 @@
   "failed": false,
   "passed": false,
   "day_pl_pct": 0.0,
-  "total_pl_pct": -3.49,
-  "trailing_pl_pct": -5.77,
+  "total_pl_pct": -3.57,
+  "trailing_pl_pct": -5.85,
   "daily_budget_used_pct": 0,
-  "total_budget_used_pct": 34.9,
+  "total_budget_used_pct": 35.7,
   "worst_daily_pct": -0.03,
   "worst_total_pct": -3.88,
   "days_traded": 14,
