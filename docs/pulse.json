@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-24 16:59 UTC",
+ "generated": "2026-12-24 21:55 UTC",
  "quotes": {
   "QQQ": {
-   "price": 682.03,
-   "chg": 0.7043085373416387,
-   "sma200": 688.5586,
-   "rsi": 56.94470093884498,
+   "price": 680.84,
+   "chg": 0.5286005374597704,
+   "sma200": 688.55265,
+   "rsi": 56.59386404040767,
    "high": 683.4863,
    "low": 678.54,
    "src": "tradingview"
   },
   "SPY": {
-   "price": 739.4899,
-   "chg": 0.6875850988508223,
-   "sma200": 737.0339,
-   "rsi": 56.483718806825834,
-   "high": 740.44,
+   "price": 740.23,
+   "chg": 0.7883557540438924,
+   "sma200": 737.038,
+   "rsi": 56.780997861739785,
+   "high": 740.47,
    "low": 736.27,
    "src": "tradingview"
   },
   "GLD": {
-   "price": 332.45,
-   "chg": 0.34408861791071393,
-   "sma200": 390.5809,
-   "rsi": 42.55430371541647,
+   "price": 332.44,
+   "chg": 0.34107029670097355,
+   "sma200": 390.58085,
+   "rsi": 42.544751746624414,
    "high": 334.105,
-   "low": 332.33,
+   "low": 332.05,
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 49771.0,
-   "chg": 5.89,
+   "price": 48540.8,
+   "chg": 3.27,
    "src": "kraken"
   },
   "XAUUSD": {
-   "price": 3645.8,
-   "chg": 0.27,
+   "price": 3646.7,
+   "chg": 0.3,
    "src": "yahoo"
   },
   "NQ1!": {
-   "price": 28323.0,
-   "chg": 0.52,
+   "price": 28272.5,
+   "chg": 0.34,
    "src": "yahoo"
   }
  },
@@ -609,14 +609,14 @@
    }
   ]
  },
- "live_equity": 96464.53,
+ "live_equity": 96464.24,
  "start_equity": 100000.0,
  "pnl": {
-  "since_start_usd": -3535.47,
-  "since_start_pct": -3.535,
+  "since_start_usd": -3535.76,
+  "since_start_pct": -3.536,
   "today_pct": 0.034,
   "from_hwm_pct": -5.818,
-  "marked_at": "16:59 UTC"
+  "marked_at": "21:55 UTC"
  },
  "health": {
   "signal_age_days": 1,
