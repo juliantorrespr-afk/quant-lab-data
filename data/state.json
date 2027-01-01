@@ -12,16 +12,16 @@
   "GLD": 0.6382545386964821
  },
  "halted": false,
- "equity": 96083.72,
- "as_of": "2026-12-30",
+ "equity": 96274.95,
+ "as_of": "2026-12-31",
  "entry": {
   "QQQ": null,
   "BTC": null,
   "GLD": 322.87
  },
  "eval": {
-  "day": "2026-12-31",
-  "day_start": 96083.71764537005,
+  "day": "2027-01-01",
+  "day_start": 96274.95219272845,
   "attempt": 1,
   "days_traded": 15,
   "worst_daily": -0.00028561207388733134,
