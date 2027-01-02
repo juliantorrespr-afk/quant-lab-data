@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 07:28 UTC",
+ "generated": "2027-01-02 15:02 UTC",
  "quotes": {
   "QQQ": {
    "price": 662.52,
@@ -29,8 +29,8 @@
    "src": "tradingview"
   },
   "BTCUSD": {
-   "price": 46922.5,
-   "chg": -0.84,
+   "price": 46702.3,
+   "chg": -1.31,
    "src": "kraken"
   },
   "XAUUSD": {
@@ -585,8 +585,8 @@
     "dist_pct": "-29.11",
     "confidence": "HIGH",
     "close": "49331.0",
-    "next_close": 47321.1,
-    "next_ret_pct": -4.074,
+    "next_close": "47321.1",
+    "next_ret_pct": "-4.074",
     "result": "RIGHT",
     "scored_on": "2027-01-01",
     "source": "LIVE"
@@ -626,7 +626,7 @@
   "since_start_pct": -3.725,
   "today_pct": 0.0,
   "from_hwm_pct": -6.003,
-  "marked_at": "07:28 UTC"
+  "marked_at": "15:02 UTC"
  },
  "health": {
   "signal_age_days": 2,
